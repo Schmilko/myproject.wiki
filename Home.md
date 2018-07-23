@@ -72,7 +72,7 @@ Delivered archive:  users will be able to move shipments they received to the ar
 - Finish Firebase - half day
 - Finish overview VC and make it initial VC - half day
 - Do archive view controllers - 1 day
-- Settings: 1 day
+- Finish API
 
 ​
 ## Week 6 - Polish
