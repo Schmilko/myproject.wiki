@@ -22,6 +22,8 @@ Package:
 - deliveryStatus: String
 - dateShipped: Date
 - userDescription: String
+- receiverAddress: String
+- itemName: String
 
 
 ## Views
