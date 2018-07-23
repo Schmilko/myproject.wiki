@@ -51,6 +51,7 @@ Delivered archive:  users will be able to move shipments they received to the ar
 - Sign-Up with Google
 - Parse to find shipping confirmations in Google
 - Since many apps already have the above automization option, there might be a service that already does it.
+- tracking API 
 
 ​
 # Weekly Milestone
@@ -59,18 +60,20 @@ Delivered archive:  users will be able to move shipments they received to the ar
 [List of tasks needed to be complete before you can start user testing]
 - finish model for 1 shipment - 1 hour
 - finish VC2 & VC3 with an archive option that doesn't do anything
-- manual add - 2 days
+- manual add - half day
+- use tracking API to check for status - 1.5 days
 - Firebase for accounts connected by signing up with e-mail, people should be able to log onto another phone and see the shipments - 3.5 days
 - Establish how sync is going to be implemented and have a specific idea of what's going to be used - half day
-- [...]
+
 ​
 ## Week 5 - Finish Features
 [List of tasks to complete the implementation of features]
 #### Finish sync: most important thing for week 5 besides FB - 3.5 days
-- Finish Firebase - 1 day
+- Finish Firebase - half day
+- Finish overview VC and make it initial VC - half day
 - Do archive view controllers - 1 day
-- Finish overview VC and make it initial VC - 1 day
-- Settings: 2 days
+- Settings: 1 day
+
 ​
 ## Week 6 - Polish
 [List of tasks needed to polish and ship to the app store]
