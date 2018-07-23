@@ -21,7 +21,7 @@ Package:
 - trackingNumber: probably string, depends on how it's formatted in e-mail
 - deliveryStatus: String
 - dateShipped: Date
-- dateDelivered: Date​
+- userDescription: String
 
 
 ## Views
