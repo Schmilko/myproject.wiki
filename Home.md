@@ -68,11 +68,12 @@ Delivered archive:  users will be able to move shipments they received to the ar
 #### Finish sync: most important thing for week 5 besides FB - 3.5 days
 - Finish Firebase - 1 day
 - Do archive view controllers - 1 day
-- Finish overview VC and make it initial VC - half day
+- Finish overview VC and make it initial VC - 1 day
+- Settings: 2 days
 ​
 ## Week 6 - Polish
 [List of tasks needed to polish and ship to the app store]
 - Make a minimalist UI - 2 days
 - Finish any unfinished features - 2 days
-- Fix bugs, make apps run smoothly - half a day
+- Fix bugs, make apps run smoothly - 1
 - Submit to appstore - half a day
