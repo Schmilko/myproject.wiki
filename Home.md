@@ -27,6 +27,7 @@ Package:
 ## Views
 [What custom views do we need to create? Include pictures of your prototypes/sketches!]
 TableViewCell for displaying each package, probably will only need 1 type for now
+Add button brings up popup view to fill in some info like tracking
 ​
 ## Controllers 
 [What controllers will we need? What will they do?]
