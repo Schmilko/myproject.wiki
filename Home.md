@@ -36,39 +36,50 @@ Add button brings up popup view to fill in some info like tracking
 1 controller for each
 
 ### VC2: 
-Deliveries: go to empty table view with nav bar that has the title "Deliveries" has add button to manually add tracking number where it asks for basic info, and on the top left "Sync" to sync with e-mail. Tab view controller you can switch to VC3.
+Login page: (or Sign Up at the bottom)
 
 ### VC3:
-Empty table view for packages sent out. Button to manually add shipments. Sync would need to be figured out later as a stretch goal.
+Registration page: text-fields for e-mail and password for now. Once user clicks register, they are taken back to the second view controller to log in. 
 
-### VC4: 
-Sent Archive: users will be able to move delivered shipments that they sent to the archive or delete them. 
+### VC4:
+Empty table view for packages sent out. Synchronized with eBay or manual add. Tab View controller to archive.
 
-### VC5:
-Delivered archive:  users will be able to move shipments they received to the archive or delete them. 
+### VC5: 
+Sent Archive: users will be able to move completed shipment to the Archive, another Table View.
+
 
 ## Other
 [Any other frameworks / things we will need? Helpers? Services?]
 - Firebase
-- Sign-Up with Google
-- Parse to find shipping confirmations in Google
-- Since many apps already have the above automization option, there might be a service that already does it.
-- tracking API 
-
+- eBay API
+- Decodable for eBay API
+- OAuth
+- RESTful 
 ​
 # Weekly Milestone
 
 ## Week 4 - Usable Build
 [List of tasks needed to be complete before you can start user testing]
-- finish model for 1 shipment - 1 hour
-- finish VC2 & VC3 with an archive option that doesn't do anything
-- manual add - half day
-- use tracking API to check for status - 1.5 days
-- Firebase for accounts connected by signing up with e-mail, people should be able to log onto another phone and see the shipments - 3.5 days
-- Establish how sync is going to be implemented and have a specific idea of what's going to be used - half day
+#### Day 3:
+- finish login & registration storyboard flow, no firebase integration or coding involved: 30 minutes
+- make VC4 & 5
+- install eBay API: 1 hour
+- write tableviewcell model with Decodable: 1 hour
+- integrate OAuth: 3 hours
+#### Day 4:
+#### Day 5:
+#### Day 6:
 
 ​
 ## Week 5 - Finish Features
+#### Day 1:
+#### Day 2:
+#### Day 3:
+#### Day 4:
+#### Day 5:
+#### Day 6:
+#### Day 7:
+
 [List of tasks to complete the implementation of features]
 #### Finish sync: most important thing for week 5 besides FB - 3.5 days
 - Finish Firebase - half day
